@@ -1,0 +1,480 @@
+--- FILE=test_69B.log BUF=8 ---
+file=test_69B.log, buf=8, lines=5, bytes=69, read_calls=10, wall=0.325 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 39.29    0.000033           3        11           read
+ 13.10    0.000011          11         1           write
+ 10.71    0.000009           9         1           munmap
+  8.33    0.000007           2         3           brk
+  7.14    0.000006           2         3           openat
+  7.14    0.000006           2         3           newfstatat
+  5.95    0.000005           5         1           prlimit64
+  4.76    0.000004           1         3           close
+  3.57    0.000003           3         1           getrandom
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         3           mprotect
+  0.00    0.000000           0         2           pread64
+  0.00    0.000000           0         1         1 access
+  0.00    0.000000           0         1           execve
+  0.00    0.000000           0         1           arch_prctl
+  0.00    0.000000           0         1           set_tid_address
+  0.00    0.000000           0         1           set_robust_list
+  0.00    0.000000           0         1           rseq
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.000084           1        46         1 total
+--- FILE=test_69B.log BUF=64 ---
+file=test_69B.log, buf=64, lines=5, bytes=69, read_calls=3, wall=0.177 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+  0.00    0.000000           0         4           read
+  0.00    0.000000           0         1           write
+  0.00    0.000000           0         3           close
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         3           mprotect
+  0.00    0.000000           0         1           munmap
+  0.00    0.000000           0         3           brk
+  0.00    0.000000           0         2           pread64
+  0.00    0.000000           0         1         1 access
+  0.00    0.000000           0         1           execve
+  0.00    0.000000           0         1           arch_prctl
+  0.00    0.000000           0         1           set_tid_address
+  0.00    0.000000           0         3           openat
+  0.00    0.000000           0         3           newfstatat
+  0.00    0.000000           0         1           set_robust_list
+  0.00    0.000000           0         1           prlimit64
+  0.00    0.000000           0         1           getrandom
+  0.00    0.000000           0         1           rseq
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.000000           0        39         1 total
+--- FILE=test_69B.log BUF=512 ---
+file=test_69B.log, buf=512, lines=5, bytes=69, read_calls=2, wall=0.155 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 44.82    0.000147         147         1           execve
+ 13.11    0.000043           5         8           mmap
+  5.49    0.000018           6         3           mprotect
+  5.49    0.000018           6         3           brk
+  5.18    0.000017           5         3           openat
+  3.96    0.000013           4         3           newfstatat
+  3.66    0.000012          12         1           write
+  3.35    0.000011           3         3           close
+  3.05    0.000010           3         3           read
+  2.44    0.000008           8         1           munmap
+  2.13    0.000007           3         2           pread64
+  1.52    0.000005           5         1         1 access
+  1.22    0.000004           4         1           prlimit64
+  0.91    0.000003           3         1           arch_prctl
+  0.91    0.000003           3         1           set_tid_address
+  0.91    0.000003           3         1           set_robust_list
+  0.91    0.000003           3         1           getrandom
+  0.91    0.000003           3         1           rseq
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.000328           8        38         1 total
+--- FILE=test_69B.log BUF=4096 ---
+file=test_69B.log, buf=4096, lines=5, bytes=69, read_calls=2, wall=0.179 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+  0.00    0.000000           0         3           read
+  0.00    0.000000           0         1           write
+  0.00    0.000000           0         3           close
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         3           mprotect
+  0.00    0.000000           0         1           munmap
+  0.00    0.000000           0         3           brk
+  0.00    0.000000           0         2           pread64
+  0.00    0.000000           0         1         1 access
+  0.00    0.000000           0         1           execve
+  0.00    0.000000           0         1           arch_prctl
+  0.00    0.000000           0         1           set_tid_address
+  0.00    0.000000           0         3           openat
+  0.00    0.000000           0         3           newfstatat
+  0.00    0.000000           0         1           set_robust_list
+  0.00    0.000000           0         1           prlimit64
+  0.00    0.000000           0         1           getrandom
+  0.00    0.000000           0         1           rseq
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.000000           0        38         1 total
+--- FILE=test_69B.log BUF=65536 ---
+file=test_69B.log, buf=65536, lines=5, bytes=69, read_calls=2, wall=0.163 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 20.60    0.000062           7         8           mmap
+ 12.96    0.000039          13         3           mprotect
+ 12.62    0.000038          19         2           pread64
+ 11.63    0.000035          11         3           newfstatat
+  8.97    0.000027           9         3           openat
+  5.32    0.000016           5         3           brk
+  4.65    0.000014           4         3           read
+  4.32    0.000013          13         1           write
+  3.99    0.000012           4         3           close
+  3.65    0.000011          11         1           munmap
+  3.32    0.000010          10         1           arch_prctl
+  1.99    0.000006           6         1         1 access
+  1.33    0.000004           4         1           set_tid_address
+  1.33    0.000004           4         1           set_robust_list
+  1.33    0.000004           4         1           rseq
+  1.00    0.000003           3         1           prlimit64
+  1.00    0.000003           3         1           getrandom
+  0.00    0.000000           0         1           execve
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.000301           7        38         1 total
+--- FILE=test_4KB.log BUF=8 ---
+file=test_4KB.log, buf=8, lines=58, bytes=4096, read_calls=513, wall=10.413 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 98.34    0.001306           2       514           read
+  0.90    0.000012          12         1           write
+  0.45    0.000006           2         3           newfstatat
+  0.30    0.000004           1         3           close
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         3           mprotect
+  0.00    0.000000           0         1           munmap
+  0.00    0.000000           0         3           brk
+  0.00    0.000000           0         2           pread64
+  0.00    0.000000           0         1         1 access
+  0.00    0.000000           0         1           execve
+  0.00    0.000000           0         1           arch_prctl
+  0.00    0.000000           0         1           set_tid_address
+  0.00    0.000000           0         3           openat
+  0.00    0.000000           0         1           set_robust_list
+  0.00    0.000000           0         1           prlimit64
+  0.00    0.000000           0         1           getrandom
+  0.00    0.000000           0         1           rseq
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.001328           2       549         1 total
+--- FILE=test_4KB.log BUF=64 ---
+file=test_4KB.log, buf=64, lines=58, bytes=4096, read_calls=65, wall=1.461 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+  0.00    0.000000           0        66           read
+  0.00    0.000000           0         1           write
+  0.00    0.000000           0         3           close
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         3           mprotect
+  0.00    0.000000           0         1           munmap
+  0.00    0.000000           0         3           brk
+  0.00    0.000000           0         2           pread64
+  0.00    0.000000           0         1         1 access
+  0.00    0.000000           0         1           execve
+  0.00    0.000000           0         1           arch_prctl
+  0.00    0.000000           0         1           set_tid_address
+  0.00    0.000000           0         3           openat
+  0.00    0.000000           0         3           newfstatat
+  0.00    0.000000           0         1           set_robust_list
+  0.00    0.000000           0         1           prlimit64
+  0.00    0.000000           0         1           getrandom
+  0.00    0.000000           0         1           rseq
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.000000           0       101         1 total
+--- FILE=test_4KB.log BUF=512 ---
+file=test_4KB.log, buf=512, lines=58, bytes=4096, read_calls=9, wall=0.311 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 33.33    0.000110         110         1           execve
+ 13.33    0.000044           5         8           mmap
+ 12.73    0.000042           4        10           read
+ 10.30    0.000034          11         3           mprotect
+  5.15    0.000017           5         3           openat
+  3.94    0.000013           4         3           newfstatat
+  3.03    0.000010          10         1           write
+  3.03    0.000010           3         3           close
+  3.03    0.000010          10         1           munmap
+  3.03    0.000010           3         3           brk
+  2.12    0.000007           3         2           pread64
+  1.52    0.000005           5         1         1 access
+  0.91    0.000003           3         1           arch_prctl
+  0.91    0.000003           3         1           set_tid_address
+  0.91    0.000003           3         1           set_robust_list
+  0.91    0.000003           3         1           prlimit64
+  0.91    0.000003           3         1           getrandom
+  0.91    0.000003           3         1           rseq
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.000330           7        45         1 total
+--- FILE=test_4KB.log BUF=4096 ---
+file=test_4KB.log, buf=4096, lines=58, bytes=4096, read_calls=2, wall=0.165 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+  0.00    0.000000           0         3           read
+  0.00    0.000000           0         1           write
+  0.00    0.000000           0         3           close
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         3           mprotect
+  0.00    0.000000           0         1           munmap
+  0.00    0.000000           0         3           brk
+  0.00    0.000000           0         2           pread64
+  0.00    0.000000           0         1         1 access
+  0.00    0.000000           0         1           execve
+  0.00    0.000000           0         1           arch_prctl
+  0.00    0.000000           0         1           set_tid_address
+  0.00    0.000000           0         3           openat
+  0.00    0.000000           0         3           newfstatat
+  0.00    0.000000           0         1           set_robust_list
+  0.00    0.000000           0         1           prlimit64
+  0.00    0.000000           0         1           getrandom
+  0.00    0.000000           0         1           rseq
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.000000           0        38         1 total
+--- FILE=test_4KB.log BUF=65536 ---
+file=test_4KB.log, buf=65536, lines=58, bytes=4096, read_calls=2, wall=0.188 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 42.31    0.000132         132         1           execve
+ 14.74    0.000046           5         8           mmap
+  5.45    0.000017           5         3           mprotect
+  5.45    0.000017           5         3           openat
+  4.49    0.000014           4         3           read
+  4.17    0.000013           4         3           newfstatat
+  3.53    0.000011          11         1           write
+  3.53    0.000011           3         3           brk
+  2.88    0.000009           3         3           close
+  2.88    0.000009           9         1           munmap
+  2.24    0.000007           3         2           pread64
+  1.92    0.000006           6         1           getrandom
+  1.60    0.000005           5         1         1 access
+  1.28    0.000004           4         1           rseq
+  0.96    0.000003           3         1           arch_prctl
+  0.96    0.000003           3         1           set_tid_address
+  0.96    0.000003           3         1           prlimit64
+  0.64    0.000002           2         1           set_robust_list
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.000312           8        38         1 total
+--- FILE=test_64KB.log BUF=8 ---
+file=test_64KB.log, buf=8, lines=924, bytes=65536, read_calls=8193, wall=157.849 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 99.41    0.022919           2      8194           read
+  0.16    0.000036          36         1           write
+  0.08    0.000019          19         1           set_robust_list
+  0.08    0.000018           6         3           mprotect
+  0.07    0.000016           5         3           newfstatat
+  0.05    0.000011          11         1           prlimit64
+  0.04    0.000009           3         3           close
+  0.04    0.000009           9         1           munmap
+  0.03    0.000007           2         3           brk
+  0.03    0.000006           2         3           openat
+  0.01    0.000003           3         1           getrandom
+  0.01    0.000003           3         1           rseq
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         2           pread64
+  0.00    0.000000           0         1         1 access
+  0.00    0.000000           0         1           execve
+  0.00    0.000000           0         1           arch_prctl
+  0.00    0.000000           0         1           set_tid_address
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.023056           2      8229         1 total
+--- FILE=test_64KB.log BUF=64 ---
+file=test_64KB.log, buf=64, lines=924, bytes=65536, read_calls=1025, wall=20.395 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 97.46    0.001535           1      1026           read
+  1.71    0.000027          27         1           write
+  0.51    0.000008           2         3           newfstatat
+  0.32    0.000005           1         3           close
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         3           mprotect
+  0.00    0.000000           0         1           munmap
+  0.00    0.000000           0         3           brk
+  0.00    0.000000           0         2           pread64
+  0.00    0.000000           0         1         1 access
+  0.00    0.000000           0         1           execve
+  0.00    0.000000           0         1           arch_prctl
+  0.00    0.000000           0         1           set_tid_address
+  0.00    0.000000           0         3           openat
+  0.00    0.000000           0         1           set_robust_list
+  0.00    0.000000           0         1           prlimit64
+  0.00    0.000000           0         1           getrandom
+  0.00    0.000000           0         1           rseq
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.001575           1      1061         1 total
+--- FILE=test_64KB.log BUF=512 ---
+file=test_64KB.log, buf=512, lines=924, bytes=65536, read_calls=129, wall=2.725 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 76.09    0.000436           3       130           read
+  7.33    0.000042           5         8           mmap
+  3.66    0.000021           7         3           mprotect
+  2.44    0.000014          14         1           write
+  1.92    0.000011           3         3           newfstatat
+  1.57    0.000009           9         1           munmap
+  1.40    0.000008           2         3           close
+  1.22    0.000007           2         3           brk
+  1.05    0.000006           2         3           openat
+  0.70    0.000004           4         1           getrandom
+  0.52    0.000003           3         1           arch_prctl
+  0.52    0.000003           3         1           set_tid_address
+  0.52    0.000003           3         1           set_robust_list
+  0.52    0.000003           3         1           prlimit64
+  0.52    0.000003           3         1           rseq
+  0.00    0.000000           0         2           pread64
+  0.00    0.000000           0         1         1 access
+  0.00    0.000000           0         1           execve
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.000573           3       165         1 total
+--- FILE=test_64KB.log BUF=4096 ---
+file=test_64KB.log, buf=4096, lines=924, bytes=65536, read_calls=17, wall=0.485 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.000011          11         1           write
+  0.00    0.000000           0        18           read
+  0.00    0.000000           0         3           close
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         3           mprotect
+  0.00    0.000000           0         1           munmap
+  0.00    0.000000           0         3           brk
+  0.00    0.000000           0         2           pread64
+  0.00    0.000000           0         1         1 access
+  0.00    0.000000           0         1           execve
+  0.00    0.000000           0         1           arch_prctl
+  0.00    0.000000           0         1           set_tid_address
+  0.00    0.000000           0         3           openat
+  0.00    0.000000           0         3           newfstatat
+  0.00    0.000000           0         1           set_robust_list
+  0.00    0.000000           0         1           prlimit64
+  0.00    0.000000           0         1           getrandom
+  0.00    0.000000           0         1           rseq
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.000011           0        53         1 total
+--- FILE=test_64KB.log BUF=65536 ---
+file=test_64KB.log, buf=65536, lines=924, bytes=65536, read_calls=2, wall=0.233 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+  0.00    0.000000           0         3           read
+  0.00    0.000000           0         1           write
+  0.00    0.000000           0         3           close
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         3           mprotect
+  0.00    0.000000           0         1           munmap
+  0.00    0.000000           0         3           brk
+  0.00    0.000000           0         2           pread64
+  0.00    0.000000           0         1         1 access
+  0.00    0.000000           0         1           execve
+  0.00    0.000000           0         1           arch_prctl
+  0.00    0.000000           0         1           set_tid_address
+  0.00    0.000000           0         3           openat
+  0.00    0.000000           0         3           newfstatat
+  0.00    0.000000           0         1           set_robust_list
+  0.00    0.000000           0         1           prlimit64
+  0.00    0.000000           0         1           getrandom
+  0.00    0.000000           0         1           rseq
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.000000           0        38         1 total
+--- FILE=test_1MB.log BUF=8 ---
+file=test_1MB.log, buf=8, lines=14769, bytes=1048576, read_calls=131073, wall=2584.680 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 99.96    0.400059           3    131074           read
+  0.01    0.000051           6         8           mmap
+  0.01    0.000026          26         1           write
+  0.00    0.000019           6         3           mprotect
+  0.00    0.000015           5         3           newfstatat
+  0.00    0.000010           3         3           close
+  0.00    0.000009           9         1           munmap
+  0.00    0.000008           2         3           brk
+  0.00    0.000007           2         3           openat
+  0.00    0.000003           3         1           arch_prctl
+  0.00    0.000003           3         1           set_tid_address
+  0.00    0.000003           3         1           set_robust_list
+  0.00    0.000003           3         1           prlimit64
+  0.00    0.000003           3         1           getrandom
+  0.00    0.000003           3         1           rseq
+  0.00    0.000000           0         2           pread64
+  0.00    0.000000           0         1         1 access
+  0.00    0.000000           0         1           execve
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.400222           3    131109         1 total
+--- FILE=test_1MB.log BUF=64 ---
+file=test_1MB.log, buf=64, lines=14769, bytes=1048576, read_calls=16385, wall=322.868 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 99.74    0.050425           3     16386           read
+  0.07    0.000035          35         1           write
+  0.04    0.000020           6         3           newfstatat
+  0.04    0.000019           6         3           mprotect
+  0.02    0.000010           3         3           close
+  0.02    0.000009           9         1           munmap
+  0.02    0.000008           2         3           brk
+  0.01    0.000005           0         8           mmap
+  0.01    0.000005           1         3           openat
+  0.01    0.000004           4         1           prlimit64
+  0.01    0.000004           4         1           getrandom
+  0.01    0.000003           3         1           arch_prctl
+  0.01    0.000003           3         1           set_tid_address
+  0.01    0.000003           3         1           set_robust_list
+  0.01    0.000003           3         1           rseq
+  0.00    0.000000           0         2           pread64
+  0.00    0.000000           0         1         1 access
+  0.00    0.000000           0         1           execve
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.050556           3     16421         1 total
+--- FILE=test_1MB.log BUF=512 ---
+file=test_1MB.log, buf=512, lines=14769, bytes=1048576, read_calls=2049, wall=41.434 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 99.13    0.005574           2      2050           read
+  0.53    0.000030          30         1           write
+  0.23    0.000013           4         3           newfstatat
+  0.11    0.000006           2         3           close
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         3           mprotect
+  0.00    0.000000           0         1           munmap
+  0.00    0.000000           0         3           brk
+  0.00    0.000000           0         2           pread64
+  0.00    0.000000           0         1         1 access
+  0.00    0.000000           0         1           execve
+  0.00    0.000000           0         1           arch_prctl
+  0.00    0.000000           0         1           set_tid_address
+  0.00    0.000000           0         3           openat
+  0.00    0.000000           0         1           set_robust_list
+  0.00    0.000000           0         1           prlimit64
+  0.00    0.000000           0         1           getrandom
+  0.00    0.000000           0         1           rseq
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.005623           2      2085         1 total
+--- FILE=test_1MB.log BUF=4096 ---
+file=test_1MB.log, buf=4096, lines=14769, bytes=1048576, read_calls=257, wall=5.975 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 76.97    0.001016           3       258           read
+ 10.98    0.000145         145         1           execve
+  3.48    0.000046           5         8           mmap
+  1.44    0.000019           6         3           mprotect
+  1.36    0.000018           6         3           openat
+  1.06    0.000014           4         3           newfstatat
+  0.83    0.000011           3         3           close
+  0.83    0.000011           3         3           brk
+  0.61    0.000008           8         1           munmap
+  0.61    0.000008           4         2           pread64
+  0.38    0.000005           5         1         1 access
+  0.30    0.000004           4         1           getrandom
+  0.23    0.000003           3         1           arch_prctl
+  0.23    0.000003           3         1           set_tid_address
+  0.23    0.000003           3         1           set_robust_list
+  0.23    0.000003           3         1           prlimit64
+  0.23    0.000003           3         1           rseq
+  0.00    0.000000           0         1           write
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.001320           4       293         1 total
+--- FILE=test_1MB.log BUF=65536 ---
+file=test_1MB.log, buf=65536, lines=14769, bytes=1048576, read_calls=17, wall=1.114 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+  0.00    0.000000           0        18           read
+  0.00    0.000000           0         1           write
+  0.00    0.000000           0         3           close
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         3           mprotect
+  0.00    0.000000           0         1           munmap
+  0.00    0.000000           0         3           brk
+  0.00    0.000000           0         2           pread64
+  0.00    0.000000           0         1         1 access
+  0.00    0.000000           0         1           execve
+  0.00    0.000000           0         1           arch_prctl
+  0.00    0.000000           0         1           set_tid_address
+  0.00    0.000000           0         3           openat
+  0.00    0.000000           0         3           newfstatat
+  0.00    0.000000           0         1           set_robust_list
+  0.00    0.000000           0         1           prlimit64
+  0.00    0.000000           0         1           getrandom
+  0.00    0.000000           0         1           rseq
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.000000           0        53         1 total

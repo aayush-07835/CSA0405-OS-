@@ -1,0 +1,4 @@
+-rw-r--r-- 1 spark spark 1048576 Dec 29 12:17 test_1MB.log
+-rw-r--r-- 1 spark spark    4096 Dec 29 12:17 test_4KB.log
+-rw-r--r-- 1 spark spark   65536 Dec 29 12:17 test_64KB.log
+-rw-r--r-- 1 spark spark      69 Dec 29 12:17 test_69B.log

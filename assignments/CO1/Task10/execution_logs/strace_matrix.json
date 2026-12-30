@@ -1,0 +1,202 @@
+[
+  {
+    "file": "test_69B.log",
+    "buf": 8,
+    "lines": 5,
+    "bytes": 69,
+    "prog_read_calls": 10,
+    "strace_read_calls": 11,
+    "total_syscalls": 46,
+    "wall_ms_under_strace": 0.325
+  },
+  {
+    "file": "test_69B.log",
+    "buf": 64,
+    "lines": 5,
+    "bytes": 69,
+    "prog_read_calls": 3,
+    "strace_read_calls": 4,
+    "total_syscalls": 39,
+    "wall_ms_under_strace": 0.177
+  },
+  {
+    "file": "test_69B.log",
+    "buf": 512,
+    "lines": 5,
+    "bytes": 69,
+    "prog_read_calls": 2,
+    "strace_read_calls": 3,
+    "total_syscalls": 38,
+    "wall_ms_under_strace": 0.155
+  },
+  {
+    "file": "test_69B.log",
+    "buf": 4096,
+    "lines": 5,
+    "bytes": 69,
+    "prog_read_calls": 2,
+    "strace_read_calls": 3,
+    "total_syscalls": 38,
+    "wall_ms_under_strace": 0.179
+  },
+  {
+    "file": "test_69B.log",
+    "buf": 65536,
+    "lines": 5,
+    "bytes": 69,
+    "prog_read_calls": 2,
+    "strace_read_calls": 3,
+    "total_syscalls": 38,
+    "wall_ms_under_strace": 0.163
+  },
+  {
+    "file": "test_4KB.log",
+    "buf": 8,
+    "lines": 58,
+    "bytes": 4096,
+    "prog_read_calls": 513,
+    "strace_read_calls": 514,
+    "total_syscalls": 549,
+    "wall_ms_under_strace": 10.413
+  },
+  {
+    "file": "test_4KB.log",
+    "buf": 64,
+    "lines": 58,
+    "bytes": 4096,
+    "prog_read_calls": 65,
+    "strace_read_calls": 66,
+    "total_syscalls": 101,
+    "wall_ms_under_strace": 1.461
+  },
+  {
+    "file": "test_4KB.log",
+    "buf": 512,
+    "lines": 58,
+    "bytes": 4096,
+    "prog_read_calls": 9,
+    "strace_read_calls": 10,
+    "total_syscalls": 45,
+    "wall_ms_under_strace": 0.311
+  },
+  {
+    "file": "test_4KB.log",
+    "buf": 4096,
+    "lines": 58,
+    "bytes": 4096,
+    "prog_read_calls": 2,
+    "strace_read_calls": 3,
+    "total_syscalls": 38,
+    "wall_ms_under_strace": 0.165
+  },
+  {
+    "file": "test_4KB.log",
+    "buf": 65536,
+    "lines": 58,
+    "bytes": 4096,
+    "prog_read_calls": 2,
+    "strace_read_calls": 3,
+    "total_syscalls": 38,
+    "wall_ms_under_strace": 0.188
+  },
+  {
+    "file": "test_64KB.log",
+    "buf": 8,
+    "lines": 924,
+    "bytes": 65536,
+    "prog_read_calls": 8193,
+    "strace_read_calls": 8194,
+    "total_syscalls": 8229,
+    "wall_ms_under_strace": 157.849
+  },
+  {
+    "file": "test_64KB.log",
+    "buf": 64,
+    "lines": 924,
+    "bytes": 65536,
+    "prog_read_calls": 1025,
+    "strace_read_calls": 1026,
+    "total_syscalls": 1061,
+    "wall_ms_under_strace": 20.395
+  },
+  {
+    "file": "test_64KB.log",
+    "buf": 512,
+    "lines": 924,
+    "bytes": 65536,
+    "prog_read_calls": 129,
+    "strace_read_calls": 130,
+    "total_syscalls": 165,
+    "wall_ms_under_strace": 2.725
+  },
+  {
+    "file": "test_64KB.log",
+    "buf": 4096,
+    "lines": 924,
+    "bytes": 65536,
+    "prog_read_calls": 17,
+    "strace_read_calls": 18,
+    "total_syscalls": 53,
+    "wall_ms_under_strace": 0.485
+  },
+  {
+    "file": "test_64KB.log",
+    "buf": 65536,
+    "lines": 924,
+    "bytes": 65536,
+    "prog_read_calls": 2,
+    "strace_read_calls": 3,
+    "total_syscalls": 38,
+    "wall_ms_under_strace": 0.233
+  },
+  {
+    "file": "test_1MB.log",
+    "buf": 8,
+    "lines": 14769,
+    "bytes": 1048576,
+    "prog_read_calls": 131073,
+    "strace_read_calls": 131074,
+    "total_syscalls": 131109,
+    "wall_ms_under_strace": 2584.68
+  },
+  {
+    "file": "test_1MB.log",
+    "buf": 64,
+    "lines": 14769,
+    "bytes": 1048576,
+    "prog_read_calls": 16385,
+    "strace_read_calls": 16386,
+    "total_syscalls": 16421,
+    "wall_ms_under_strace": 322.868
+  },
+  {
+    "file": "test_1MB.log",
+    "buf": 512,
+    "lines": 14769,
+    "bytes": 1048576,
+    "prog_read_calls": 2049,
+    "strace_read_calls": 2050,
+    "total_syscalls": 2085,
+    "wall_ms_under_strace": 41.434
+  },
+  {
+    "file": "test_1MB.log",
+    "buf": 4096,
+    "lines": 14769,
+    "bytes": 1048576,
+    "prog_read_calls": 257,
+    "strace_read_calls": 258,
+    "total_syscalls": 293,
+    "wall_ms_under_strace": 5.975
+  },
+  {
+    "file": "test_1MB.log",
+    "buf": 65536,
+    "lines": 14769,
+    "bytes": 1048576,
+    "prog_read_calls": 17,
+    "strace_read_calls": 18,
+    "total_syscalls": 53,
+    "wall_ms_under_strace": 1.114
+  }
+]

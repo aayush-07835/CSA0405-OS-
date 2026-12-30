@@ -1,0 +1,6 @@
+Case A baseline  (h1=90.0%, h2=99.00%): 110.800 ns
+  Cache level contribution  h1*t1             = 0.900 ns (0.81%)
+  RAM level contribution    (1-h1)*h2*t2      = 9.900 ns (8.94%)
+  SSD level contribution    (1-h1)*(1-h2)*t3  = 100.000 ns (90.25%)
+Raise cache  +1.0% (h1=91.0%, h2=99.00%): 99.820 ns  (saves 10.980 ns, 9.91%)
+Raise memory +0.1% (h1=90.0%, h2=99.10%): 100.810 ns  (saves 9.990 ns, 9.02%)

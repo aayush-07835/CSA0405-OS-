@@ -1,0 +1,4 @@
+parent PID: 699
+spawned job A with child PID 701 (not reaped)
+spawned job B with child PID 702 (not reaped)
+spawned job C with child PID 703 (not reaped)

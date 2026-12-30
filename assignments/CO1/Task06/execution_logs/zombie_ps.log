@@ -1,0 +1,6 @@
+=== ps -o pid,ppid,stat,cmd (showing zombie processes) ===
+    PID    PPID STAT CMD
+    699     637 S    ./zombie_demo
+    701     699 Z    [true] <defunct>
+    702     699 Z    [sh] <defunct>
+    703     699 Z    [zombie_demo] <defunct>

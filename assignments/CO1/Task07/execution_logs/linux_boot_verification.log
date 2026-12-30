@@ -1,0 +1,28 @@
+$ uname -a
+Linux ace 6.12.117+ #1 SMP Wed Nov 18 14:59:03 UTC 2026 x86_64 GNU/Linux
+
+$ cat /proc/version
+Linux version 6.12.117+ (builder@a17c58b4062d) (Chromium OS 17.0_pre498229-r33 clang version 17.0.0 (/mnt/host/source/src/third_party/llvm-project 14f0776550b5a49e1c42f49a00213f7f3fa047bf), LLD 17.0.0) #1 SMP Wed Nov 18 14:59:03 UTC 2026
+
+$ cat /proc/cmdline
+root=/dev/pmem0p3 systemd.gpt_auto=0 console=ttyS0 panic=-1 no_timer_check noreplace-smp rootwait ro noresume loglevel=4 security=apparmor virtio_net.napi_tx=1 nmi_watchdog=0 csm.disabled=1 sysctl.kernel.kexec_load_disabled=1 sysctl.vm.compaction_proactiveness=0 systemd.hostname=ace
+
+$ cat /proc/uptime
+575.19 1122.69
+
+$ ps -ef | head -n 8
+UID          PID    PPID  C STIME TTY          TIME CMD
+spark          1       0  0 12:08 ?        00:00:01 /usr/bin/python3 /root/shell_wrapper.py --socket_path=/tmp/shell.sock
+root          19       1  0 12:08 ?        00:00:00 /usr/bin/bash /usr/bin/entrypoint_internet.sh
+root          21      19  0 12:08 ?        00:00:00 sudo -u spark /opt/sandbox_bridge/bin/sandbox_bridge_daemon serve
+spark         25      21  0 12:08 ?        00:00:00 /opt/sandbox_bridge/bin/sandbox_bridge_daemon serve
+root          40       1  0 12:08 ?        00:00:00 /usr/bin/Xtigervnc :1 -SecurityTypes None -geometry 2560x1440 -FrameRate 30 -AlwaysShared -SendPrimary=0 -SetPrimary=0 -localhost=0
+spark        222       1  0 12:08 ?        00:00:00 tmux new-session -d -s main -c /working_dir
+spark        223     222  0 12:08 pts/0    00:00:00 -bash
+
+$ dmesg | head -n 5
+dmesg: read kernel buffer failed: Operation not permitted
+
+$ systemd-analyze
+System has not been booted with systemd as init system (PID 1). Can't operate.
+Failed to connect to bus: Host is down
